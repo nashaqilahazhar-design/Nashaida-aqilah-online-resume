@@ -197,7 +197,6 @@
 
 
 <section class="video-section">
-
     <h2>🎬 My Video Memories ♡</h2>
 
     <p>
@@ -205,27 +204,21 @@
         experiences and special moments throughout my journey!
     </p>
 
-    <div class="video-grid">
-
-        <div class="video-frame">
-            <video controls preload="metadata">
-                <source src="Video/video1.mp4" type="video/mp4">
-            </video>
-            <p>♡ Video Memory 1 ♡</p>
-        </div>
-
-        <div class="video-frame">
-            <video controls preload="metadata">
-                <source src="Video/video2.mp4" type="video/mp4">
-            </video>
-            <p>♡ Video Memory 2 ♡</p>
-        </div>
-
+<div class="video-grid" style="display: flex; justify-content: center; align-items: flex-start; gap: 24px; flex-wrap: wrap; margin: 25px auto;">
+    <div class="video-frame" style="width: 340px; padding: 12px; background: #fff5f8; border: 2px solid #f4bfd2; border-radius: 18px; box-shadow: 0 4px 12px rgba(220, 140, 170, 0.15); box-sizing: border-box; text-align: center;">
+        <video width="316" height="195" controls preload="metadata" style="width: 100%; height: 195px; object-fit: contain; background: #fceaf1; border-radius: 10px; display: block;">
+            <source src="Video/video1.mp4" type="video/mp4">
+        </video>
+        <p style="color: #b76e8b; font-size: 14px; margin: 10px 0 3px;">♡ Video Memory 1 ♡</p>
     </div>
-</section>
 
-
-
+    <div class="video-frame" style="width: 340px; padding: 12px; background: #fff5f8; border: 2px solid #f4bfd2; border-radius: 18px; box-shadow: 0 4px 12px rgba(220, 140, 170, 0.15); box-sizing: border-box; text-align: center;">
+        <video width="316" height="195" controls preload="metadata" style="width: 100%; height: 195px; object-fit: contain; background: #fceaf1; border-radius: 10px; display: block;">
+            <source src="Video/video2.mp4" type="video/mp4">
+        </video>
+        <p style="color: #b76e8b; font-size: 14px; margin: 10px 0 3px;">♡ Video Memory 2 ♡</p>
+    </div>
+</div>
 
 </section>
 
